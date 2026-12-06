@@ -1,0 +1,218 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas de Afiação de Alicates · Fichas visuais por defeito</title>
+<meta name="description" content="Fichas visuais para identificar o defeito do alicate pela imagem, entender a causa e saber como corrigir.">
+<meta name="theme-color" content="#4B5661">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Atlas de Afiação de Alicates · Fichas visuais por defeito">
+<meta property="og:description" content="Identifique o defeito pela imagem, entenda a causa e saiba como corrigir.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1E252C">
+<meta property="og:url" content="https://atlas-alicates.vercel.app/"><meta property="og:image" content="https://atlas-alicates.vercel.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Atlas Ilustrado de Afiação de Alicates">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://atlas-alicates.vercel.app/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* PALETA — primária: cinza metálico · secundárias: verde de ação (CTA) + amarelo faísca (destaques) */
+:root{
+  --petroleo:#4B5661;   /* primária: cinza metálico (aço escovado) — barras, selos, ticks, blocos */
+  --petroleo2:#667381;  /* variação clara do metal */
+  --escuro:#1E252C;     /* grafite: fundos escuros, títulos e rodapé */
+  --acao:#1FA45B;       /* secundária 1: verde de ação — botões de compra */
+  --acaoT:#137A3E;      /* verde para texto sobre fundo claro (contraste) */
+  --acaoE:#127A41;      /* sombra do botão */
+  --destaque:#FFC629;   /* secundária 2: amarelo faísca — destaques e selos */
+  --vermelho:#C92A2A;
+  --gelo:#F2F4F6;--aco:#E4E8EC;--linha:#D0D6DC;--texto:#3C4650}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--texto);background:#fff;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{color:var(--escuro);line-height:1.15;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,46px);max-width:760px;margin:0 auto 14px}h2{font-size:clamp(26px,4.4vw,40px);margin-bottom:26px}h3{font-size:20px}
+em{font-style:normal;color:var(--acaoT)}
+.topbar{background:linear-gradient(180deg,#5C6773,var(--petroleo));color:#fff;text-align:center;font-weight:700;font-size:13px;padding:9px 16px}.topbar b{color:var(--destaque)}
+section{padding:60px 16px;text-align:center}.col{max-width:440px;margin:0 auto}
+.hero{background:linear-gradient(var(--aco),#fbfcfc);padding-top:40px}
+.hero h2.sub{font-size:clamp(18px,3.4vw,23px);margin:0 auto 18px;max-width:560px;font-weight:700}
+.olho{color:var(--petroleo);font-weight:700;font-size:13px;text-transform:uppercase;margin-bottom:22px;letter-spacing:.02em}
+/* ESPAÇO PARA MOCKUPS — troque o conteúdo pela <img> quando as imagens estiverem prontas */
+.mock{border:2px dashed #8F9BA7;border-radius:14px;background:repeating-linear-gradient(45deg,#f0f2f4 0 12px,#e6e9ed 12px 24px);display:flex;align-items:center;justify-content:center;aspect-ratio:1;width:100%;color:var(--escuro);font-size:13px;text-align:center;padding:14px;overflow:hidden}
+.mock b{display:block;font-size:14px}.mock small{display:block;opacity:.75;margin-top:2px}
+.mock:has(img){border:0;background:none;padding:0;aspect-ratio:auto}.mock:has(img)>div{display:none}.mock img{width:100%;display:block}
+.mock.ficha{width:min(420px,82vw);flex:none;aspect-ratio:3/2;border-radius:10px;box-shadow:0 8px 22px #0003}
+.mock.wide{aspect-ratio:3/2}.mock.foto{aspect-ratio:4/3;margin:12px 0}
+.checks{list-style:none;text-align:left;margin:20px 0 26px}.checks li{position:relative;padding:0 0 11px 36px;font-weight:600;color:var(--escuro);font-size:15px}
+.checks li:before{content:"✓";position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;background:var(--petroleo);color:#fff;font-size:13px;display:grid;place-items:center}
+.checks li.nao{color:#8b949e}.checks li.nao:before{content:"✕";background:#adb5bd}
+.btn{display:flex;justify-content:center;gap:10px;align-items:center;background:linear-gradient(180deg,#2BB86A,var(--acao));color:#fff;text-decoration:none;font-weight:800;text-transform:uppercase;border-radius:50px;padding:19px 22px;box-shadow:0 5px 0 var(--acaoE);animation:pulsa 2.2s infinite;border:0;cursor:pointer;font-family:inherit;font-size:15px;width:100%}
+.btn i{font-style:normal}@keyframes pulsa{50%{transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){.btn,.trilho{animation:none!important}.marquee{overflow-x:auto!important}}
+.seguro{font-size:12px;margin-top:14px}
+.escuro{background:var(--escuro)}.escuro h2{color:#fff}.escuro em{color:var(--destaque)}
+.marquee{overflow:hidden;margin:0 -16px}.trilho{display:flex;gap:14px;width:max-content;animation:rola 70s linear infinite;padding:0 7px}@keyframes rola{to{transform:translateX(-50%)}}
+.chips{display:grid;gap:10px;margin-top:28px}.chips div{background:#fff;border-radius:12px;padding:13px;font-weight:700;color:var(--escuro)}.chips div:before{content:"✓ ";color:var(--petroleo)}
+/* ficha demonstrativa */
+.amostra{background:#fff;border:3px solid var(--petroleo);border-radius:16px;overflow:hidden;text-align:left;box-shadow:0 18px 40px #0005;margin-bottom:12px}
+.amostra header{background:linear-gradient(180deg,#5C6773,var(--petroleo));color:#fff;display:flex;justify-content:space-between;padding:10px 14px;font-size:12px;font-weight:700}.amostra header span:last-child{color:var(--destaque)}
+.amostra .corpo{padding:16px}
+.campo{border-left:4px solid var(--destaque);padding:2px 0 2px 12px;margin:12px 0;font-size:13.5px}.campo b{display:block;color:var(--escuro);text-transform:uppercase;font-size:11.5px}
+.semaforo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}.semaforo span{border-radius:8px;padding:8px 4px;text-align:center;font-size:11px;font-weight:800;background:var(--aco);color:#7a8793}.semaforo .on{background:var(--destaque);color:#1F1400;outline:3px solid var(--escuro)}
+.nota{font-size:12px;margin-top:12px}
+.gelo{background:var(--gelo)}
+.num{display:flex;gap:14px;align-items:center;background:#fff;border-left:4px solid var(--destaque);border-radius:12px;padding:18px;margin-bottom:12px;text-align:left;font-size:14px;box-shadow:0 4px 14px #1E252C12}.num i{font-style:normal;font-weight:800;color:var(--petroleo);background:var(--aco);border-radius:50%;min-width:36px;height:36px;display:grid;place-items:center;font-size:13px}.num b{color:var(--escuro)}
+.chamada{background:linear-gradient(180deg,#59646F,#3F4953);color:#fff}.chamada h2{color:#fff}.chamada em{color:var(--destaque)}.chamada p{margin-bottom:26px;font-weight:500;color:#fff}.chamada .seguro{display:none}
+.card{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:18px;margin-bottom:12px;text-align:left;display:flex;gap:14px;font-size:14px}.card>span{font-size:24px}.card h3{font-size:16px;margin-bottom:4px}
+.antes,.depois{border-radius:14px;padding:20px;text-align:left;margin-bottom:12px;font-size:14px}.antes{background:#fdf0ee;border:1px solid #f1c4bd}.depois{background:var(--escuro);color:#fff}.depois b{color:#fff}.antes ul,.depois ul{list-style:none;margin-top:8px}.antes li:before{content:"✕  ";color:var(--vermelho)}.depois li:before{content:"✓  ";color:var(--destaque)}
+.caixa{background:#fff;border-radius:16px;padding:20px;box-shadow:0 10px 30px #1E252C18}
+.selo{display:inline-block;background:var(--petroleo);color:#fff;border-radius:30px;padding:5px 18px;font-weight:800;font-size:12px;margin-bottom:14px}
+.banner{background:linear-gradient(180deg,#5C6773,#3F4953);color:#fff;border-radius:16px;padding:26px 18px;margin-top:34px}.banner strong{display:block;font-size:42px;line-height:1.1;margin:8px 0;color:var(--destaque)}
+.bonus{background:#fff;border:3px dashed var(--acao);border-radius:20px;padding:30px 18px 20px;margin:0 auto 34px;position:relative}.bonus>.selo{position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--destaque);color:#1F1400}.bonus h3{margin:14px 0 8px}.bonus .sit{font-size:12px;font-weight:700;color:var(--acaoT);text-transform:uppercase;margin:12px 0 0}.bonus .valor{font-size:13px;font-weight:700;color:var(--escuro);margin:10px 0}.dica{background:var(--gelo);border-radius:10px;padding:10px;font-size:13px;margin:14px 0;color:var(--escuro)}.incluso{border:2px dashed var(--acao);color:var(--acaoT);border-radius:40px;padding:11px;font-weight:800;font-size:13px}
+.plano{background:#fff;border:2px solid var(--linha);border-radius:20px;padding:24px 18px;margin-bottom:30px}.plano.top{border:3px solid var(--petroleo);box-shadow:0 16px 40px #4B566130}.plano.top .selo{background:var(--destaque);color:#1F1400}.plano h3{font-size:24px;margin-bottom:14px}
+.preco{font-size:52px;font-weight:800;color:var(--escuro);margin:6px 0 14px;line-height:1.1}.top .preco{color:var(--petroleo)}
+.plano .btn.simples{background:var(--petroleo);color:#fff;box-shadow:0 5px 0 var(--escuro);animation:none;font-size:14px}
+.medalha{width:130px;height:130px;border-radius:50%;background:var(--destaque);border:6px double var(--escuro);display:grid;place-content:center;margin:0 auto 18px;color:#1F1400;font-weight:800;line-height:1;font-size:13px}.medalha b{font-size:46px}
+details{background:#fff;border:1px solid var(--linha);border-radius:12px;margin-bottom:10px;text-align:left;padding:15px 18px}summary{cursor:pointer;font-weight:700;color:var(--escuro);font-size:14.5px;list-style:none;display:flex;justify-content:space-between;gap:12px}summary:after{content:"+";color:var(--acaoT);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details p{font-size:14px;margin-top:10px}
+footer{background:var(--escuro);color:#b9c1c9;text-align:center;padding:36px 16px;font-size:12px}footer p{max-width:620px;margin:10px auto}footer a{color:#fff}
+/* popup de upgrade (plano básico → completo) */
+.modal-backdrop{display:none;position:fixed;inset:0;background:#0d1114b8;z-index:99;align-items:center;justify-content:center;padding:14px}.modal-backdrop.show{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:440px;width:100%;max-height:92vh;overflow:auto;text-align:center}
+.pop-band{background:var(--petroleo);color:#fff;font-size:13px;font-weight:600;padding:12px 40px;position:relative}.pop-band .close{position:absolute;right:12px;top:8px;color:#fff;text-decoration:none;font-size:18px}
+.pop-body{padding:20px 18px 22px}.pop-body h3{font-size:21px;margin-bottom:14px}.pop-row{display:flex;gap:12px;align-items:center;margin-bottom:14px}.pop-mock{position:relative;flex:1}.pop-mock .mock{font-size:11px}.pop-off{position:absolute;top:-8px;right:-6px;background:var(--vermelho);color:#fff;font-weight:800;border-radius:50%;width:48px;height:48px;display:grid;place-content:center;font-size:13px;line-height:1}.pop-off small{font-size:9px}
+.pop-price{flex:1}.pop-old{font-size:13px}.pop-new{font-size:42px;font-weight:800;color:var(--petroleo);line-height:1.1}.pop-new sup{font-size:16px}.pop-new small{font-size:18px}.pop-save{display:inline-block;background:var(--aco);color:var(--escuro);font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px}
+.pop-list{list-style:none;text-align:left;font-size:13px;margin-bottom:12px}.pop-list li:before{content:"✓ ";color:var(--petroleo);font-weight:800}
+.pop-loss{background:#fdf0ee;border-radius:10px;padding:10px;font-size:12.5px;text-align:left;margin-bottom:14px}.pop-trust{font-size:12px;margin:10px 0}.btn-link{display:block;font-size:12.5px;color:#5b6672;text-decoration:underline;margin-top:8px}
+</style>
+<!-- TODO: Meta Pixel (PageView) e UTMify entram aqui, com os IDs desta oferta -->
+</head><body><main>
+
+<!-- 1 · BARRA DO TOPO -->
+<div class="topbar">⚡ PLANO COMPLETO COM <b>PREÇO DE LANÇAMENTO</b></div>
+
+<!-- 2 · HERO: promessa + capa + 3-4 benefícios + CTA -->
+<section class="hero"><h1>O alicate <em>continua mastigando?</em> Descubra o defeito pela imagem e veja como corrigir</h1>
+<h2 class="sub">Fichas visuais por defeito, para afiar com diagnóstico e não no palpite</h2>
+<p class="olho">Para afiadores iniciantes e quem atende salões</p>
+<div class="col"><figure class="mock"><img src="hero.jpg" alt="Atlas de Afiação de Alicates: apostila com fichas visuais por defeito" onerror="this.remove()"><div><b>MOCKUP · CAPA</b><small>capa do Atlas + 2 fichas abertas (1:1)</small></div></figure>
+<p style="margin-top:24px"><b>Afiar não é só passar a lima.</b> Antes de encostar na peça, você precisa saber qual é o defeito, por que ele aparece e qual correção ele pede.</p>
+<ul class="checks"><li>Foto ampliada do defeito</li><li>Sintoma no uso e causa provável</li><li>Ângulo e movimento ilustrados</li><li>Teste final e quando recusar o serviço</li></ul>
+<a class="btn" href="#planos">Quero as fichas <i>→</i></a><p class="seguro">🔒 ✉️ Acesso imediato em PDF · Compra segura</p></div></section>
+
+<!-- 3 · FICHA POR DENTRO (escuro): amostra + carrossel de fichas + chips -->
+<section class="escuro"><h2>Veja como é uma<br>ficha por dentro</h2><div class="col"><div class="amostra"><header><span>ATLAS DE AFIAÇÃO</span><span>FICHA MODELO</span></header><div class="corpo">
+<h3>Alicate afiado que continua mastigando a cutícula</h3>
+<figure class="mock foto"><img src="ficha-modelo-foto.jpg" alt="Foto ampliada do defeito: alicate amassando a amostra em vez de cortar" loading="lazy"></figure>
+<div class="campo"><b>Sintoma no uso</b>Puxa a pele, exige força e deixa fiapo em vez de cortar liso.</div>
+<div class="campo"><b>Causa provável</b>Pontas desalinhadas ou lâminas que não se encontram em todo o comprimento do corte.</div>
+<div class="campo"><b>Ferramenta e abrasivo</b>Indicados na ficha, conforme o defeito encontrado.</div>
+<div class="campo"><b>Ângulo e movimento</b>Ilustrados passo a passo, mantendo o ângulo original da lâmina.</div>
+<div class="campo"><b>Teste final</b>Corte em papel fino ou látex: tem que cortar limpo, sem puxar.</div>
+<div class="campo"><b>Decisão</b></div><div class="semaforo"><span>AFIAR</span><span class="on">AJUSTAR ANTES</span><span>RECUSAR</span></div>
+<div class="campo"><b>Quando recusar</b>Quando a peça já passou do ponto de recuperação. A ficha mostra os sinais.</div></div></div>
+<p class="nota" style="color:#b9c1c9;margin-bottom:30px">Exemplo ilustrativo do formato.</p></div>
+<div class="marquee"><div class="trilho">
+<figure class="mock ficha"><img src="ficha-21.jpg" alt="Ficha 21: Mastigando a cutícula" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-22.jpg" alt="Ficha 22: Ponta aberta" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-23.jpg" alt="Ficha 23: Fundo aberto" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-24.jpg" alt="Ficha 24: Aberto no meio" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-25.jpg" alt="Ficha 25: Beiço de pulga" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-26.jpg" alt="Ficha 26: Ponta cega" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-31.jpg" alt="Ficha 31: Folga na mola" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-33.jpg" alt="Ficha 33: Parafuso solto" loading="lazy"></figure></div></div>
+<div class="col chips"><div>Defeito em zoom</div><div>Causa provável</div><div>Ângulo e movimento</div><div>Teste final e recusa</div></div></section>
+
+<!-- 4 · O QUE MUDA (4 passos numerados) -->
+<section class="gelo"><h2>O que muda na <em>sua bancada</em></h2><div class="col">
+<div class="num"><i>01</i><p><b>Reconhece o defeito:</b> compara a peça com a foto ampliada e dá nome ao problema.</p></div>
+<div class="num"><i>02</i><p><b>Entende a causa:</b> descobre por que o alicate falha antes de encostar na lima.</p></div>
+<div class="num"><i>03</i><p><b>Corrige com método:</b> ferramenta, abrasivo, ângulo e movimento ilustrados.</p></div>
+<div class="num"><i>04</i><p><b>Testa e decide:</b> faz o teste de corte e sabe quando é melhor recusar o serviço.</p></div></div></section>
+
+<!-- 5 · FAIXA DE IMAGENS EM USO (bancada, maleta de salão, teste de corte) -->
+<section style="background:var(--aco)"><div class="marquee"><div class="trilho">
+<figure class="mock ficha"><img src="ficha-10.jpg" alt="Ficha 10: Ferramentas da bancada" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-57.jpg" alt="Ficha 57: Atendimento a salões, coleta e entrega" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-11.jpg" alt="Ficha 11: Teste do papel" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-14.jpg" alt="Ficha 14: Olhar com lupa 10x" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-19.jpg" alt="Ficha 19: Afiar, ajustar ou recusar" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-54.jpg" alt="Ficha 54: Quando recusar o serviço" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-56.jpg" alt="Ficha 56: Orçamento, como cobrar" loading="lazy"></figure><figure class="mock ficha"><img src="ficha-58.jpg" alt="Ficha 58: Ficha de OS e garantia" loading="lazy"></figure></div></div></section>
+
+<!-- 6 · CHAMADA (bloco colorido com pergunta) -->
+<section class="chamada"><div class="col"><h2>Você entregaria <em>esse alicate?</em></h2><p>Entregar uma peça mal afiada gera retrabalho, cliente insatisfeita e, às vezes, uma peça perdida. Com as fichas, você olha, diagnostica e só então corrige.</p><a class="btn" href="#planos">Quero as fichas <i>→</i></a><p class="seguro">🔒 ✉️ Acesso imediato em PDF · Compra segura</p></div></section>
+
+<!-- 7 · PARA QUEM É (cards) -->
+<section class="gelo"><h2>Para quem é <em>este material?</em></h2><div class="col">
+<div class="card"><span>🔧</span><div><h3>Afiador iniciante</h3><p>Para quem está aprendendo e ainda erra o diagnóstico da peça.</p></div></div>
+<div class="card"><span>💼</span><div><h3>Quem quer atender salões</h3><p>Para recuperar a maleta de um salão com mais segurança, sem estragar peça.</p></div></div>
+<div class="card"><span>💅</span><div><h3>Manicure que afia o próprio alicate</h3><p>Para entender o que está errado antes de tentar consertar.</p></div></div>
+<div class="card"><span>📋</span><div><h3>Quem já afia e quer padronizar</h3><p>Para ter um roteiro único de diagnóstico, orçamento e recusa.</p></div></div>
+<p class="nota"><b>Importante:</b> material de orientação. Afiação exige prática e proteção para olhos e mãos. Não prometemos renda ou resultado.</p></div></section>
+
+<!-- 8 · ANTES / DEPOIS -->
+<section><h2>Do “afiei e voltou” ao <em>“sei o que fazer”</em></h2><div class="col">
+<div class="antes"><b>HOJE</b><ul><li>Afia no palpite e o alicate volta mastigando</li><li>Vídeo solto não mostra o defeito da sua peça</li><li>Estraga a peça e perde a cliente</li></ul></div>
+<div class="depois"><b>COM O ATLAS</b><ul><li>Compara a peça com a foto ampliada do defeito</li><li>Entende a causa e segue o ângulo e o movimento</li><li>Testa antes de entregar e recusa o que não tem conserto</li></ul></div></div></section>
+
+<!-- 9 · MOMENTO DA DÚVIDA (cards com aspas) -->
+<section class="gelo"><h2>Feito para o <em>momento exato da dúvida</em></h2><div class="col"><p style="margin:-10px 0 20px;font-size:14px">Você não vai ler o Atlas inteiro de uma vez. Vai abrir na bancada, direto na ficha do defeito que está na sua frente.</p>
+<div class="card"><span>🔍</span><div><h3>“Afiei e ele continua mastigando. Por quê?”</h3><p>Você compara com as fichas, encontra o defeito e vê a causa provável.</p></div></div>
+<div class="card"><span>📐</span><div><h3>“A ponta está aberta. O que eu faço?”</h3><p>Você segue o ângulo e o movimento ilustrados, sem improvisar.</p></div></div>
+<div class="card"><span>🚫</span><div><h3>“Dá para recuperar ou eu recuso?”</h3><p>Cada ficha traz os sinais de quando é melhor não aceitar o serviço.</p></div></div>
+<div class="card"><span>💰</span><div><h3>“Quanto eu cobro por esse serviço?”</h3><p>O bloco de preço e orçamento ajuda a montar o valor e a explicar ao salão.</p></div></div></div></section>
+
+<!-- 10 · TUDO O QUE VOCÊ VAI RECEBER -->
+<section><h2>Tudo o que você vai receber</h2><div class="col"><div class="caixa"><span class="selo">ACESSO IMEDIATO</span><h3>Atlas de Afiação de Alicates — <span class="n">60</span> fichas</h3><br>
+<figure class="mock"><img src="capa-atlas.jpg" alt="Capa do Atlas Ilustrado de Afiação de Alicates com 60 mapas visuais" loading="lazy"></figure>
+<ul class="checks"><li>Anatomia do alicate de cutícula</li><li>Diagnóstico antes de afiar</li><li>Defeitos de corte, com causa e correção</li><li>Mola, articulação e alicate de unha</li><li>Técnica de afiação: ângulo, movimento e abrasivo</li><li>Erros que inutilizam a peça e quando recusar</li><li>Orçamento e atendimento a salões</li><li>Foto ampliada, causa, correção e teste em cada ficha</li><li>PDF para consultar no celular ou imprimir</li></ul></div>
+<div class="banner">🎁 Quem leva o <u>Plano Completo</u> recebe<strong>2 bônus</strong><small>O ROTEIRO PARA CAPTAR SALÕES VAI NOS DOIS PLANOS</small></div></div></section>
+
+<!-- 11 · BÔNUS (escuro) -->
+<section class="escuro"><h2>E ainda vem junto:</h2><div class="col">
+<div class="bonus"><span class="selo">BÔNUS #01</span><figure class="mock"><img src="bonus-01.jpg" alt="Bônus 01: Roteiro de Mensagem para Captar Salões" onerror="this.remove()"><div><b>MOCKUP · ROTEIRO</b><small>mensagens para salões (1:1)</small></div></figure><p class="sit">SITUAÇÃO: Quer oferecer o serviço a um salão</p><h3>Roteiro de Mensagem para Captar Salões</h3><p>Mensagens prontas para se apresentar, oferecer a recuperação da maleta e combinar a retirada.</p><div class="dica">💡 Para copiar, ajustar e enviar.</div><div class="incluso">INCLUSO NOS DOIS PLANOS</div></div>
+<div class="bonus"><span class="selo">BÔNUS #02</span><figure class="mock"><img src="bonus-02.jpg" alt="Bônus 02: Kit Atendimento, tabela de preços e ficha de ordem de serviço" onerror="this.remove()"><div><b>MOCKUP · KIT ATENDIMENTO</b><small>tabela de preços + ordem de serviço (1:1)</small></div></figure><p class="sit">SITUAÇÃO: Chegou a hora de passar o orçamento</p><h3>Kit Atendimento: Tabela de Preços e Ficha de Ordem de Serviço</h3><p>Monte a tabela de valores e registre a peça, o defeito encontrado e o que foi combinado com o cliente.</p><div class="dica">💡 Para imprimir e anexar a cada serviço.</div><p class="valor">Valor avulso: <s>R$ 12,90</s></p><div class="incluso">INCLUSO NO PLANO COMPLETO</div></div></div></section>
+
+<!-- 12 · PLANOS -->
+<section class="gelo" id="planos"><h2>Escolha o plano ideal para você</h2><p style="margin:-14px auto 22px;max-width:420px">Pagamento único. Sem mensalidade. Acesso vitalício ao material.</p><div class="col">
+<div class="plano"><h3>Plano Básico</h3><figure class="mock" style="margin-bottom:6px"><img src="plano-basico.jpg" alt="Plano Básico: Atlas de Afiação de Alicates" onerror="this.remove()"><div><b>MOCKUP · PLANO BÁSICO</b></div></figure><ul class="checks"><li><span class="n">60</span> fichas visuais de afiação</li><li>Bônus 01 — Roteiro para captar salões</li><li class="nao">Tabela de preços e orçamento</li><li class="nao">Ficha de Ordem de Serviço</li></ul><div class="preco">R$ 17,00</div><p class="nota" style="margin:-8px 0 18px">Pagamento único</p>
+<!-- TODO: checkout do plano básico -->
+<a class="btn simples" id="ctaBasico" href="#upsellModal">Quero o plano básico</a></div>
+<div class="plano top"><span class="selo">🏆 MAIS ESCOLHIDO</span><h3>Plano Completo</h3><figure class="mock" style="margin-bottom:6px"><img src="plano-completo.jpg" alt="Plano Completo: Atlas com 2 bônus" onerror="this.remove()"><div><b>MOCKUP · PLANO COMPLETO</b></div></figure><p class="nota" style="margin:12px 0"><b>Você não recebe só as fichas.</b> Recebe também o que precisa para orçar e registrar cada serviço.</p><ul class="checks"><li><span class="n">60</span> fichas visuais de afiação</li><li>Bônus 01 — Roteiro para captar salões</li><li>Bônus 02 — Tabela de preços e Ficha de Ordem de Serviço</li></ul><div class="preco">R$ 27,00</div><p class="nota" style="margin:-8px 0 18px">Pagamento único · leve o Kit Atendimento por só R$ 10,00 a mais</p>
+<!-- TODO: checkout do plano completo -->
+<a class="btn" id="ctaCompleto" href="#CHECKOUT_COMPLETO">Quero o plano completo <i>→</i></a><p class="seguro">🔒 ✉️ Acesso imediato em PDF · Compra segura</p></div></div></section>
+
+<!-- 13 · GARANTIA -->
+<section style="background:#fff8e1"><div class="col"><div class="medalha">GARANTIA<b>7</b>DIAS</div><h2>Garantia de 7 dias</h2><p>Compra 100% segura. Use o material por 7 dias e, se não gostar, peça o reembolso.</p></div></section>
+
+<!-- 14 · COMO CHEGA ATÉ VOCÊ -->
+<section><h2>Como o Atlas<br>chega até você</h2><div class="col">
+<div class="num"><i>1</i><p><b>Conclua a compra</b><br>Pagamento único, sem mensalidade.</p></div>
+<div class="num"><i>2</i><p><b>Acesso liberado na hora</b><br>O PDF chega pelo e-mail da compra.</p></div>
+<div class="num"><i>3</i><p><b>Abra no celular</b><br>Vá direto à ficha do defeito que está na bancada.</p></div>
+<div class="num"><i>4</i><p><b>Imprima o que quiser</b><br>Deixe as fichas que mais usa por perto.</p></div></div></section>
+
+<!-- 15 · FAQ -->
+<section class="gelo"><h2>Perguntas frequentes</h2><div class="col">
+<details open><summary>Como vou receber o material?</summary><p>Em PDF, pelo e-mail usado na compra, com acesso liberado logo após a confirmação do pagamento.</p></details>
+<details><summary>É um curso em vídeo?</summary><p>Não. É um material ilustrado de consulta, feito para você abrir na ficha do defeito que está na sua frente, sem assistir horas de vídeo.</p></details>
+<details><summary>Serve só para alicate de cutícula?</summary><p>Não. As 60 fichas cobrem alicate de cutícula e também pontos do alicate de unha, como ponta que não fecha e curvatura.</p></details>
+<details><summary>Preciso de máquina de afiação?</summary><p>Cada ficha indica a ferramenta e o abrasivo para aquele defeito, para você escolher o que usar a partir do que já tem.</p></details>
+<details><summary>Posso estragar a peça?</summary><p>Sim, uma afiação errada pode inutilizar a peça. Por isso o Atlas traz um bloco sobre os erros que estragam a peça e, em cada ficha, os sinais de quando recusar o serviço.</p></details>
+<details><summary>Isso garante renda como afiador?</summary><p>Não. O material orienta diagnóstico, correção e atendimento. O resultado depende da sua prática e da sua região.</p></details>
+<details><summary>Que cuidados devo ter?</summary><p>Use proteção para olhos e mãos ao afiar e consulte sempre as orientações de segurança do seu equipamento.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Peça o reembolso em até 7 dias e devolvemos o valor pago.</p></details></div></section>
+
+<!-- 16 · CTA FINAL -->
+<section style="background:var(--aco)"><div class="col"><h2>Antes de afiar de novo, <em>descubra o defeito</em></h2><a class="btn" href="#planos">Quero o Atlas agora <i>→</i></a><p class="seguro">🔒 ✉️ Acesso imediato em PDF · Compra segura</p></div></section>
+</main>
+
+<!-- 17 · RODAPÉ -->
+<footer><b style="color:#fff">Atlas de Afiação de Alicates</b><p>Compra segura · Acesso imediato · Envio por e-mail</p><p>Material de orientação. Afiação exige prática e proteção para olhos e mãos. Não promete renda nem substitui treinamento presencial. Produto digital em PDF.</p><p>Este site não é afiliado ao Facebook nem à Meta. Facebook é marca da Meta Platforms, Inc.</p><p><a href="#">Política de Privacidade</a> · <a href="#">Termos de Uso</a> · <a href="#">Suporte</a></p></footer>
+
+<!-- 18 · POPUP DE UPGRADE (abre ao clicar no plano básico) -->
+<div class="modal-backdrop" id="upsellModal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="popTitle"><div class="pop-band">⚡ Oferta para quem escolheu o plano básico<a class="close" id="popClose" href="#planos" role="button" aria-label="Fechar">✕</a></div><div class="pop-body"><h3 id="popTitle">Espere! Por só R$ 10,00 a mais, leve o Kit Atendimento</h3>
+<div class="pop-row"><div class="pop-mock"><figure class="mock"><img src="plano-completo.jpg" alt="Plano Completo" onerror="this.remove()"><div><b>MOCKUP</b><small>plano completo</small></div></figure><span class="pop-off">10%<small>OFF</small></span></div><div class="pop-price"><div class="pop-old">De <s>R$ 29,90</s> por</div><div class="pop-new"><sup>R$</sup>27<small>,00</small></div><span class="pop-save">Economize R$ 2,90</span></div></div>
+<ul class="pop-list"><li><span class="n">60</span> fichas visuais de afiação</li><li>Bônus 01 — Roteiro para captar salões</li><li>Bônus 02 — Tabela de preços e Ficha de Ordem de Serviço</li></ul>
+<div class="pop-loss">⚠️ <b>Sem esta oferta, ficam de fora:</b> a Tabela de Preços e Orçamento e a Ficha de Ordem de Serviço.</div>
+<!-- TODO: checkout do plano completo (popup) e do básico -->
+<a href="#CHECKOUT_COMPLETO_POPUP" id="upsellYes" class="btn">SIM! QUERO O PLANO COMPLETO POR R$ 27,00</a><p class="pop-trust">🛡️ Garantia de 7 dias · Pagamento único · Acesso vitalício</p><a href="#CHECKOUT_BASICO" class="btn-link" id="upsellNo">Não, obrigado. Vou continuar só com o Plano Básico (R$ 17,00)</a></div></div></div>
+
+<script>
+/* número de fichas: altere aqui e atualiza a página inteira */
+var N_FICHAS=60;document.querySelectorAll('.n').forEach(function(e){e.textContent=N_FICHAS});
+/* carrossel infinito */
+document.querySelectorAll('.trilho').forEach(function(t){[].slice.call(t.children).forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');t.appendChild(k)})});
+/* popup de upgrade */
+var modal=document.getElementById('upsellModal'),last=null;
+function openModal(){last=document.activeElement;modal.classList.add('show');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';document.getElementById('upsellYes').focus()}
+function closeModal(){modal.classList.remove('show');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';try{last&&last.focus()}catch(e){}}
+document.getElementById('ctaBasico').addEventListener('click',function(e){e.preventDefault();openModal()});
+document.getElementById('popClose').addEventListener('click',function(e){e.preventDefault();closeModal()});
+modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeModal()});
+/* TODO: repasse de UTMs aos links do checkout e evento InitiateCheckout do Pixel (copiar do script da página da coleta, trocando host e IDs) */
+</script>
+</body></html>
