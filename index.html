@@ -224,4 +224,11 @@ modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeModal()});
 /* TODO: repasse de UTMs aos links do checkout e evento InitiateCheckout do Pixel (copiar do script da página da coleta, trocando host e IDs) */
 </script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('#ctaBasico,#ctaCompleto,#upsellYes,#upsellNo');
+  if(!a||!window.clarity)return;
+  window.clarity('event',{ctaBasico:'clicou_plano_basico',ctaCompleto:'checkout_completo_27',upsellYes:'checkout_completo_17',upsellNo:'checkout_basico_10'}[a.id]);
+},true);
+</script>
 </body></html>
