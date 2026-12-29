@@ -87,21 +87,6 @@ footer{background:var(--escuro);color:#b9c1c9;text-align:center;padding:36px 16p
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zslatmu3a4");
 </script>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1183456224110494');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1183456224110494&ev=PageView&noscript=1"/></noscript>
-<!-- End Meta Pixel Code -->
 </head><body><main>
 
 <!-- 1 · BARRA DO TOPO -->
@@ -237,7 +222,6 @@ document.getElementById('ctaBasico').addEventListener('click',function(e){e.prev
 document.getElementById('popClose').addEventListener('click',function(e){e.preventDefault();closeModal()});
 modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeModal()});
-/* TODO: repasse de UTMs aos links do checkout e evento InitiateCheckout do Pixel (copiar do script da página da coleta, trocando host e IDs) */
 </script>
 <script>
 document.addEventListener('click',function(e){
@@ -303,12 +287,5 @@ document.addEventListener('click',function(e){
   // reforça no momento do toque/clique (cobre o botão dentro do popup)
   ['mousedown','touchstart','click','keydown'].forEach(function(ev){ document.addEventListener(ev,apply,true); });
 })();
-</script>
-<script>
-/* Meta Pixel: InitiateCheckout ao clicar nos botões que levam ao checkout */
-(function(){var V={'tHZ5r6Rg5wFFltZZuvzKQg':[10,'Plano Basico'],'rxLbNFHbdOvnIURhGowFBd':[27,'Plano Completo'],'sZyZ9bxpJcaFbK1teifSk7':[17,'Plano Completo (oferta popup)']};
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="ggcheckout.app"]');if(!a||typeof fbq!=='function')return;
-var m=a.getAttribute('href').match(/checkout\/v5\/(\w+)/),v=m&&V[m[1]];if(!v)return;
-fbq('track','InitiateCheckout',{value:v[0],currency:'BRL',content_name:v[1]});},true);})();
 </script>
 </body></html>
